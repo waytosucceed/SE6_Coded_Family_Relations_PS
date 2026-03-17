@@ -1,0 +1,165 @@
+{
+  "heading": "SE6_Coded Family Relations",
+  "topics": [
+    {
+      "heading": "Coded Family Relations",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": "Use the following code to determine the family relationships and answer the question.<br><br><b>A + B</b> → A is the son of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the mother of B<br><b>A = B</b> → A is the sister of B<br><br>What relationship is indicated by the expression <b>P = R − Q</b>?",
+    "options": [
+      { "text": "P is the daughter of Q" },
+      { "text": "P is the sister of Q" },
+      { "text": "P is the aunt of Q's children" },
+      { "text": "P is the aunt of Q" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "Use the following code to determine the family relationships and answer the question.<br><br><b>A + B</b> → A is the son of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the mother of B<br><b>A = B</b> → A is the sister of B<br><br>What does the expression <b>P ÷ R × Q</b> represent?",
+    "options": [
+      { "text": "P is the mother of Q" },
+      { "text": "P is the grandmother of Q" },
+      { "text": "P is the aunt of Q" },
+      { "text": "P is the sister of Q" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "story": "<b>Use the following code to determine the family relationships and answer the question:</b><br><br><b>A + B</b> → A is the daughter of B<br><b>A − B</b> → A is the husband of B<br><b>A × B</b> → A is the brother of B",
+    "question": "If the expression <b>P + Q − R</b> is given, which of the following statements is correct?",
+    "options": [
+      { "text": "R is the mother of P" },
+      { "text": "R is the sister-in-law of P" },
+      { "text": "R is the aunt of P" },
+      { "text": "R is the mother-in-law of P" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "story": "<b>Use the following code to determine the family relationships and answer the question:</b><br><br><b>A + B</b> → A is the daughter of B<br><b>A − B</b> → A is the husband of B<br><b>A × B</b> → A is the brother of B",
+    "question": "If <b>P × Q + R</b> represents a family relation, which statement must be true?",
+    "options": [
+      { "text": "P is the brother of R" },
+      { "text": "P is the uncle of R" },
+      { "text": "P is the son of R" },
+      { "text": "P is the father of R" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "story": "<b>Use the following code to determine the family relationships and answer the question:</b><br><br><b>A + B</b> → A is the daughter of B<br><b>A − B</b> → A is the husband of B<br><b>A × B</b> → A is the brother of B",
+    "question": "If <b>P + Q × R</b> represents a family relation, which statement is correct?",
+    "options": [
+      { "text": "P is the niece of R" },
+      { "text": "P is the daughter of R" },
+      { "text": "P is the cousin of R" },
+      { "text": "P is the daughter-in-law of R" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Use the following code to determine the family relationships and answer the question.<br><br><b>P + Q</b> → P is the brother of Q<br><b>P × Q</b> → P is the father of Q<br><b>P − Q</b> → P is the sister of Q<br><br>Which expression shows <b>S is the niece of T</b>?",
+    "options": [
+      { "text": "T × M + S − K" },
+      { "text": "K − S × M + T" },
+      { "text": "T + M × S − K" },
+      { "text": "T × S + M − K" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Use the following code to determine the family relationships and answer the question.<br><br><b>P − Q</b> → P is the husband of Q<br><b>P + Q</b> → P is the sister of Q<br><b>P × Q</b> → P is the son of Q<br><br>Which expression indicates <b>A is the daughter of B</b>?",
+    "options": [
+      { "text": "C × B + A" },
+      { "text": "B + C × A" },
+      { "text": "D × B + C + A" },
+      { "text": "A + D × B" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 8,
+    "question": "Use the following code to determine the family relationships and answer the question.<br><br><b>X − Z</b> → X is the mother of Z<br><b>X × Z</b> → X is the father of Z<br><b>X + Z</b> → X is the daughter of Z<br><br>If <b>M − N × T + Q</b> represents a family relation, which statement is incorrect?",
+    "options": [
+      { "text": "T is N's daughter" },
+      { "text": "N is the wife of Q" },
+      { "text": "M is the mother-in-law of Q" },
+      { "text": "Q is the wife of N" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "story": "<b>Use the following family relation code to answer the question:</b><br><br><b>A + B</b> → A is the father of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the daughter of B",
+    "question": "If the expression <b>P − R + Q</b> represents a family relationship, which of the following statements is true?",
+    "options": [
+      { "text": "P is the mother of Q" },
+      { "text": "Q is the daughter of P" },
+      { "text": "P is the aunt of Q" },
+      { "text": "P is the sister of Q" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "story": "<b>Use the following family relation code to answer the question:</b><br><br><b>A + B</b> → A is the father of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the daughter of B",
+    "question": "If the expression <b>P − R × Q</b> represents a family relationship, which of the following statements is true?",
+    "options": [
+      { "text": "P is the sister of Q" },
+      { "text": "Q is the husband of P" },
+      { "text": "P is the sister-in-law of Q" },
+      { "text": "Q is the son of P" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "story": "<b>Use the following family relation code to answer the question:</b><br><br><b>A + B</b> → A is the father of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the daughter of B",
+    "question": "If the expression <b>P × R − Q</b> represents a family relationship, which of the following statements is true?",
+    "options": [
+      { "text": "P is the brother-in-law of Q" },
+      { "text": "P is the brother of Q" },
+      { "text": "P is the uncle of Q" },
+      { "text": "P is the father of Q" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "story": "<b>Use the following family relation code to answer the question:</b><br><br><b>A + B</b> → A is the father of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the daughter of B",
+    "question": "If the expression <b>P + R ÷ Q</b> represents a family relationship, which of the following statements is true?",
+    "options": [
+      { "text": "P is the brother of Q" },
+      { "text": "P is the son of Q" },
+      { "text": "P is the husband of Q" },
+      { "text": "P is the father of Q" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "story": "<b>Use the following family relation code to answer the question:</b><br><br><b>A + B</b> → A is the father of B<br><b>A − B</b> → A is the wife of B<br><b>A × B</b> → A is the brother of B<br><b>A ÷ B</b> → A is the daughter of B",
+    "question": "If the expression <b>P ÷ R + S + Q</b> represents a family relationship, which of the following statements is true?",
+    "options": [
+      { "text": "P is the daughter of Q" },
+      { "text": "Q is the aunt of P" },
+      { "text": "P is the aunt of Q" },
+      { "text": "P is the mother of Q" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
